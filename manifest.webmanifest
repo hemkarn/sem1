@@ -1,0 +1,30 @@
+{
+ "id": "./",
+ "name": "LLB Sem 1",
+ "short_name": "LLB Sem 1",
+ "description": "Questions and answers for LL.B. Semester I: Law of Contract and Legal Language",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fffefa",
+ "theme_color": "#fcf0b6",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-full-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
