@@ -1,5 +1,5 @@
 // Keeps a copy of the page on the phone so it opens without internet.
-const CACHE = 'llb-sem-1-6c3433916b';
+const CACHE = 'llb-sem-1-93f48a939d';
 const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-full-512.png'];
 const usable = r => r.ok && !r.redirected;   // never store a sign-in or error page
 
