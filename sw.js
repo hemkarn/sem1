@@ -21,6 +21,7 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  if (u.pathname.toLowerCase().endsWith('.pdf')) return;   // PDFs open as themselves
   e.respondWith((async () => {
     const c = await caches.open(CACHE);
     const saved = await c.match(e.request.mode === 'navigate' ? './' : e.request, { ignoreSearch: true });
